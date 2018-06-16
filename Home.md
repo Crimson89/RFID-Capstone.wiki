@@ -1,6 +1,6 @@
 Welcome to the RFID-Capstone wiki!
 
-##Required Libraries##
+## Required Libraries
 - [pigpio](http://abyz.me.uk/rpi/pigpio/) (sudo apt-get install pigpio)
 - [Wiring Pi](http://wiringpi.com) (sudo apt-get install git-core)
 - [libcurl](https://curl.haxx.se/libcurl/) (sudo apt-get install libcurl4-openssl-dev)
