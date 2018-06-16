@@ -2,16 +2,14 @@ Welcome to the RFID-Capstone wiki!
 
 **Required Libraries** 
 - pigpio (sudo apt-get install pigpio)
+- Wiring Pi (sudo apt-get install git-core)
 - curl (sudo apt-get install libcurl4-openssl-dev)
-
+- [BCM2835](https://github.com/Crimson89/RFID-Capstone/blob/master/bcm2835-1.52.tar.gz)
 ## Design Documentation
 * [Product Design Specification](https://github.com/Crimson89/RFID-Capstone/blob/master/Project%20Requirements.docx)
-* Project Schedule
-* Detailed Design
-* Test Plan
 * Bill of Materials
 ## Eagle CAD Files
-* Schematic
-* PCB Board Layout
+* [Schematic](https://github.com/Crimson89/RFID-Capstone/blob/master/reader_v1.sch)
+* [PCB Board Layout](https://github.com/Crimson89/RFID-Capstone/blob/master/reader_v1.brd)
 
-## Source Code
+## [Source Code](https://github.com/Crimson89/RFID-Capstone/tree/master/src)
