@@ -7,7 +7,7 @@ Welcome to the RFID-Capstone wiki!
 - [BCM2835](https://github.com/Crimson89/RFID-Capstone/blob/master/bcm2835-1.52.tar.gz)
 ## Design Documentation
 * [Product Design Specification](https://github.com/Crimson89/RFID-Capstone/blob/master/Project%20Requirements.docx)
-* Bill of Materials
+* [Bill of Materials](https://github.com/Crimson89/RFID-Capstone/blob/master/Materials.xlsx)
 ## Eagle CAD Files
 * [Schematic](https://github.com/Crimson89/RFID-Capstone/blob/master/reader_v1.sch)
 * [PCB Board Layout](https://github.com/Crimson89/RFID-Capstone/blob/master/reader_v1.brd)
