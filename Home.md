@@ -10,6 +10,7 @@ The Electronics Prototyping Lab (EPL) is a Rapid Manufacturing lab located in FA
 ## Design Documentation
 * [Product Design Specification](https://github.com/Crimson89/RFID-Capstone/blob/master/Project%20Requirements.docx)
 * [Bill of Materials](https://github.com/Crimson89/RFID-Capstone/blob/master/Materials.xlsx)
+* [Project Documentation](https://github.com/Crimson89/RFID-Capstone/blob/master/Documentation.docx)
 ## Eagle CAD Files
 * [Schematic](https://github.com/Crimson89/RFID-Capstone/blob/master/reader_v1.sch)
 * [PCB Board Layout](https://github.com/Crimson89/RFID-Capstone/blob/master/reader_v1.brd)
