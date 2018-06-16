@@ -1,4 +1,6 @@
-Welcome to the RFID-Capstone wiki!
+# Multi-Band RFID Reader & Registration System
+
+The Electronics Prototyping Lab (EPL) is a Rapid Manufacturing lab located in FAB 84-10. This project outlines a system that would allow only registered users to operate equipment in the lab. Design constraints required use of a custom RFID reader to scan a card or tag and permit/deny the user access to specific equipment. The project was made into a joint capstone with the CS department made up of the the server backend (CS Capstone) and the system frontend (ECE Capstone).
 
 ## Required Libraries
 - [pigpio](http://abyz.me.uk/rpi/pigpio/) (sudo apt-get install pigpio)
